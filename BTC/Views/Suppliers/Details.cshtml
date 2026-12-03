@@ -1,0 +1,28 @@
+@model Supplier
+
+@{
+    ViewData["Title"] = "Details Supplier";
+}
+
+<h2>Details: Supplier</h2>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.CompanyName)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.CompanyName)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.City)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.City)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Email)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Email)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Phone)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Phone)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.CreationDate)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.CreationDate)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Rating)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Rating)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.IsActive)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.IsActive)</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

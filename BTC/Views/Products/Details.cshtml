@@ -1,0 +1,22 @@
+@model Product
+
+@{
+    ViewData["Title"] = "Details Product";
+}
+
+<h2>Details: Product</h2>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Name)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Name)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Price)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Price)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Quantity)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Quantity)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Category)</dt>
+    <dd class="col-sm-9">@Model.Category?.Name</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>
